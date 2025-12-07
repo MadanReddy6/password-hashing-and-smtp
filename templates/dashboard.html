@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card border-info">
+    <div class="card-header bg-info text-white">
+        <h4 class="mb-0">Dashboard</h4>
+    </div>
+    <div class="card-body">
+        <h5 class="card-title">Welcome, {{ username }}!</h5>
+        <p class="card-text">You have successfully logged in.</p>
+        <hr>
+        <p>This demonstrates that your password was verified against the hashed value in the database.
+            We never stored your actual password.</p>
+
+        <a href="{{ url_for('logout') }}" class="btn btn-danger">Logout</a>
+    </div>
+</div>
+{% endblock %}
